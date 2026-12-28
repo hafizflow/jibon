@@ -1,0 +1,13 @@
+{
+  // Static site: Cloudflare only serves dist/. Without this file, wrangler tries to
+  // set the project up itself and breaks the pre-render step.
+  "$schema": "https://unpkg.com/wrangler/config-schema.json",
+  "name": "jibon",
+  "compatibility_date": "2026-12-28",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./dist",
+    "html_handling": "drop-trailing-slash",
+    "not_found_handling": "404-page"
+  }
+}
