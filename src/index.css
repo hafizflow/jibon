@@ -1,0 +1,61 @@
+@import 'tailwindcss';
+@import '@fontsource/baloo-da-2/latin-700.css';
+@import '@fontsource/baloo-da-2/bengali-700.css';
+@import '@fontsource-variable/nunito-sans/index.css';
+
+@theme {
+  --font-display: 'Baloo Da 2', ui-rounded, system-ui, sans-serif;
+  --font-sans: 'Nunito Sans Variable', system-ui, sans-serif;
+  --color-paper: #fbfaf7;
+  --color-ink: #2b0d4a;
+  --color-soft: #5f4b73;
+  --color-line: #ddd5e6;
+  --color-pink: #d3126c;
+  --color-pink-deep: #ad0b57;
+  --ease-out-soft: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  html { scroll-padding-top: 6rem; background: var(--color-paper); }
+  body { @apply bg-paper font-sans text-lg leading-relaxed text-ink antialiased; }
+  h1, h2, h3 { @apply font-display font-bold text-balance; line-height: 1.02; letter-spacing: -0.015em; }
+  p { text-wrap: pretty; }
+  :focus-visible { outline: 3px solid var(--color-pink); outline-offset: 3px; }
+  main:focus { outline: none; }
+  button { cursor: pointer; }
+  ::selection { background: var(--color-pink); color: #fff; }
+}
+
+@utility wrap { width: min(100% - 2.5rem, 76rem); margin-inline: auto; }
+@utility dots { background-image: radial-gradient(#cfc3dc 1.3px, transparent 1.4px); background-size: 26px 26px; }
+
+/* Selection handles: the four squares a design tool draws round a selected object. */
+@utility handles {
+  position: absolute; inset: -5px; pointer-events: none; border: 2px solid var(--color-pink);
+  &::before, &::after {
+    content: ''; position: absolute; inset-inline: -6px; height: 10px;
+    background:
+      linear-gradient(#fff, #fff) left 2px center / 6px 6px no-repeat,
+      linear-gradient(#fff, #fff) right 2px center / 6px 6px no-repeat,
+      linear-gradient(var(--color-pink), var(--color-pink)) left / 10px 10px no-repeat,
+      linear-gradient(var(--color-pink), var(--color-pink)) right / 10px 10px no-repeat;
+  }
+  &::before { top: -6px; }
+  &::after { bottom: -6px; }
+}
+
+.page-enter { animation: page-in 0.35s var(--ease-out-soft); }
+@keyframes page-in { from { opacity: 0; transform: translateY(12px); } }
+
+dialog {
+  opacity: 0; transform: translateY(16px) scale(0.97);
+  transition: opacity 0.22s, transform 0.28s var(--ease-out-soft), display 0.28s allow-discrete, overlay 0.28s allow-discrete;
+  &[open] { opacity: 1; transform: none; }
+  &::backdrop { background: rgb(43 13 74 / 0.72); }
+}
+@starting-style { dialog[open] { opacity: 0; transform: translateY(16px) scale(0.97); } }
+body:has(dialog[open]) { overflow: hidden; }
+
+@media (prefers-reduced-motion: reduce) {
+  *, ::before, ::after { animation-duration: 0.01ms !important; transition-duration: 0.01ms !important; }
+}

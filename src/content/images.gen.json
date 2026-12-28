@@ -1,0 +1,186 @@
+{
+  "avatar": {
+    "width": 276,
+    "height": 276,
+    "widths": [
+      276
+    ]
+  },
+  "butterfly": {
+    "width": 808,
+    "height": 632,
+    "widths": [
+      480,
+      808
+    ]
+  },
+  "butterfly-2": {
+    "width": 1200,
+    "height": 1609,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "butterfly-3": {
+    "width": 1200,
+    "height": 760,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "cake": {
+    "width": 808,
+    "height": 632,
+    "widths": [
+      480,
+      808
+    ]
+  },
+  "chips": {
+    "width": 808,
+    "height": 632,
+    "widths": [
+      480,
+      808
+    ]
+  },
+  "chips-2": {
+    "width": 1200,
+    "height": 937,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "chips-3": {
+    "width": 1200,
+    "height": 795,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "curry": {
+    "width": 808,
+    "height": 632,
+    "widths": [
+      480,
+      808
+    ]
+  },
+  "ecommerce": {
+    "width": 808,
+    "height": 632,
+    "widths": [
+      480,
+      808
+    ]
+  },
+  "growth": {
+    "width": 808,
+    "height": 632,
+    "widths": [
+      480,
+      808
+    ]
+  },
+  "growth-1": {
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      480,
+      800,
+      1080
+    ]
+  },
+  "growth-2": {
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      480,
+      800,
+      1080
+    ]
+  },
+  "growth-3": {
+    "width": 1080,
+    "height": 1080,
+    "widths": [
+      480,
+      800,
+      1080
+    ]
+  },
+  "motion": {
+    "width": 808,
+    "height": 632,
+    "widths": [
+      480,
+      808
+    ]
+  },
+  "mustard": {
+    "width": 808,
+    "height": 632,
+    "widths": [
+      480,
+      808
+    ]
+  },
+  "panjabi": {
+    "width": 808,
+    "height": 632,
+    "widths": [
+      480,
+      808
+    ]
+  },
+  "panjabi-2": {
+    "width": 1200,
+    "height": 922,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "panjabi-3": {
+    "width": 1200,
+    "height": 819,
+    "widths": [
+      480,
+      800,
+      1200
+    ]
+  },
+  "semai": {
+    "width": 808,
+    "height": 632,
+    "widths": [
+      480,
+      808
+    ]
+  },
+  "typography": {
+    "width": 808,
+    "height": 632,
+    "widths": [
+      480,
+      808
+    ]
+  },
+  "womens": {
+    "width": 808,
+    "height": 632,
+    "widths": [
+      480,
+      808
+    ]
+  }
+}
